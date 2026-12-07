@@ -1,0 +1,159 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Syed Ibrar Hussain, PhD
+  given: Syed Ibrar 
+  family: Hussain
+  alternate: ''  # Example: 王伟
+  pronunciation: ''  # Example: Wáng Wěi
+  pronouns: he/him
+postnominals:
+  - PhD
+  - MIEEE
+status:
+  icon: "☕️"
+role: Research Fellow
+bio: |
+  <div style="text-align: justify;">
+ I am a postdoctoral researcher working at the intersection of
+ artificial intelligence, data science, biomedical imaging, and
+ analytical chemistry. My research focuses on developing machine
+ learning and deep learning approaches for complex biomedical and
+ high-dimensional analytical datasets, with applications in
+ medical imaging, bioinformatics, and breathomics.
+
+ My expertise includes multimodal learning, computer vision,
+ generative models, statistical learning, feature selection,
+ explainable AI, and reproducible computational pipelines.
+ I have experience working with MRI/PET imaging, large-scale
+ biomedical datasets, volatile organic compound (VOC) profiling,
+ and advanced analytical data, alongside GPU-accelerated
+ computing and high-performance computing environments.
+  </div>
+affiliations:
+  - name: University of Plymouth, Plymouth, United Kingdom
+    url: https://www.plymouth.ac.uk/
+  - name: University of Palermo, Palermo, Italy
+    url: https://unipa.it/
+
+links:
+  - icon: at-symbol
+    url: syed.ibraras@gmail.com
+    label: E-mail Me
+  - icon: brands/x
+    url: https://x.com/ibrar_khwarizmi
+  - icon: brands/github
+    url: https://github.com/ibrar-syed
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/ibrar-syed
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=HunitD0AAAAJ&hl=en
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-9391-3858
+
+interests:
+  - Deep/Machine Learning
+  - Computer Vision
+  - Medical Imaging
+  - Adaptive Learning Systems
+
+education:
+  - degree: PhD in Mathematics and Computer Science
+    institution: University of Palermo, Palermo, Italy
+    start: 2021-01-11
+    end: 2025-02-27
+    summary: |
+      Advanced Learning Algorithms with Optimized Pre-processing Techniques for Enhanced Diagnostic Performance in Medical Imaging
+    button:
+      text: Download dissertation
+      url: https://www.researchgate.net/publication/395030972_Advanced_Learning_Algorithms_with_Optimized_Pre-processing_Techniques_for_Enhanced_Diagnostic_Performance_in_Medical_Imaging
+      icon: hero/arrow-down-tray
+  - degree: MS in Applied Mathematics
+    institution: University of Gujrat, Pakistan
+    start: 2017-10-20
+    end: 2019-09-30
+  - degree: BS in Mathematics and Computer Science
+    institution: University of Gujrat, Pakistan
+    start: 2013-09-01
+    end: 2017-10-30
+experience:
+  - role: Senior AI Research Scientist
+    org: Fondazione RiMed, 
+    start: 2024-11-01
+    end: 2025-12-31
+    summary: |
+      - Developed multi-modal vision systems for anomaly detection in complex structures using volumetric imaging
+      - Implemented deep generative architectures (GANs, CNNs, Diffusion Networks) for precision recognition tasks
+      - Designed noise-robust preprocessing pipelines for MRI/PET, reducing artifacts.
+      - Created multi-task frameworks improving detection accuracy for overlapping morphological features.
+      - Exploring explainable AI (XAI) methods to improve model transparency and critical decision systems.
+      - Collaborating with domain specialists to operationalize vision solutions in regulated environments
+      - Engaging in research and publications to advance AI applications in medical imaging.
+    button:
+      text: View portfolio
+      url: /
+      icon: hero/arrow-down-tray
+  - role: Research Exchange Scholar
+    org: University of Houston, Houston, TX, USA
+    start: 2024-01-01
+    end: 2024-10-31
+    summary: |
+      <ul>
+      <li>Developed volumetric image preprocessing pipelines with artifact reduction, spatial normalization, and noise suppression
+      <li>Implemented signal enhancement techniques (FFT, adaptive filtering) for feature refinement in temporal-spatial data streams
+      <li>Designed ensemble-based prediction systems using Random Forests for complex pattern recognition tasks
+      <li>Architected Linux-based data processing workflows for large-scale dataset management (10TB+)
+      <li>Configured GPU-accelerated HPC environments for distributed deep learning (TensorFlow/PyTorch)
+      <li>Created multimodal fusion frameworks integrating imaging, signal, and contextual metadata
+      <li>Collaborated with cross-functional teams on computer vision and research is published in peer-reviewed journals.
+      <ul>
+skills:
+  - name: Technical Skills
+    items:
+      - label: Python
+        level: 5
+      - label: Deep/Machine Learning
+        level: 5
+      - label: Medical Imaging
+        level: 4
+  - name: Research & Communication
+    items:
+      - label: Academic Writing
+        level: 5
+      - label: Conference Presentations
+        level: 4
+      - label: Scientific Publications
+        level: 4
+
+languages:
+  - name: Urdu
+    level: 5
+    label: Native
+  - name: Punjabi
+    level: 5
+    label: Native
+  - name: English
+    level: 5
+    label: Advanced
+  - name: Italian
+    level: 3
+    label: Basic
+
+awards:
+  - title: Merit-Based Graduate Scholarship
+    awarder: University of Gujrat, Pakistan
+    date: "2016-10-01"
+    summary: Punjab Education Endowment Fund (Awarded to top 2% of students)
+    icon: hero/trophy
+
+  - title: Fully Funded PhD Scholarship 
+    awarder: University of Palermo
+    date: "2024-09-25"
+    icon: hero/trophy
+
+  - title: Graduate Gold Medalist in Applied Mathematics  
+    awarder: University of Gujrat, Pakistan
+    summary: Academic and Research Excellence Gold Medal | Top-ranked cohort graduate     
+    date: "2021-07-15"
+    icon: hero/trophy

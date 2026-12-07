@@ -1,144 +1,237 @@
 schema: hugoblox/author/v1
 slug: me
 is_owner: true
+
 name:
-  display: Syed Ibrar Hussain, PhD
-  given: Syed Ibrar 
+  display: Syed Ibrar Hussain, PhD, MIEEE
+  given: Syed Ibrar
   family: Hussain
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
+  alternate: ''
+  pronunciation: ''
   pronouns: he/him
+
 postnominals:
   - PhD
   - MIEEE
+
 status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+  icon: "🔬"
+
+role: Research Fellow in Data Science and Analytical Chemistry
+
 bio: |
-  <div style="text-align: justify;">
-  I am a postdoctoral researcher specializing in multimodal and generative deep learning for biomedical imaging and genetics. Experienced in developing CNNs, GANs, and diffusion models for medical imaging, integrating heterogeneous datasets to learn representations predictive of phenotypic and genotypic factors. Skilled in distributed HPC, Python-based deep learning frameworks (PyTorch/TensorFlow), and reproducible AI pipelines for research in high-dimensional biomedical data.
-  </div>
+  I am a postdoctoral researcher working at the intersection of artificial intelligence, machine learning, biomedical data science, and analytical chemistry. My research focuses on developing statistical learning and deep learning approaches for complex biomedical and high-dimensional analytical datasets, with applications in medical imaging, bioinformatics, and breathomics.
+
+  My expertise spans multimodal learning, computer vision, generative models, medical image analysis, feature selection, explainable artificial intelligence, and reproducible computational pipelines. My research also involves the analysis of volatile organic compounds (VOCs) and breathomics data using advanced analytical techniques, with an emphasis on biomarker discovery, disease classification, and biological interpretation.
+
+  I have experience working with large-scale biomedical datasets, MRI/PET imaging, Python-based machine learning frameworks, GPU-accelerated computing, and high-performance computing environments. I am particularly interested in developing robust, interpretable, and transferable AI methods for biomedical and scientific discovery.
+
 affiliations:
-  - name: University of Palermo, Palermo, Italy
-    url: https://unipa.it/
+  - name: University of Plymouth, Plymouth, United Kingdom
+    url: https://www.plymouth.ac.uk/
 
 links:
   - icon: at-symbol
-    url: syed.ibraras@gmail.com
-    label: E-mail Me
+    url: mailto:syed.ibraras@gmail.com
+    label: Email
+
   - icon: brands/x
     url: https://x.com/ibrar_khwarizmi
+    label: X
+
   - icon: brands/github
     url: https://github.com/ibrar-syed
+    label: GitHub
+
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/ibrar-syed
+    label: LinkedIn
+
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=HunitD0AAAAJ&hl=en
+    label: Google Scholar
+
   - icon: academicons/orcid
     url: https://orcid.org/0000-0002-9391-3858
+    label: ORCID
 
 interests:
-  - Deep/Machine Learning
-  - Computer Vision
-  - Medical Imaging
-  - Adaptive Learning Systems
+  - Artificial Intelligence and Machine Learning
+  - Deep Learning and Generative Models
+  - Biomedical Imaging and Computer Vision
+  - Bioinformatics and Biomedical Data Science
+  - Breathomics and VOC Profiling
+  - High-Dimensional Data Analysis
+  - Statistical Learning and Feature Selection
+  - Explainable Artificial Intelligence
+  - Multimodal Learning
+  - Foundation Models for Scientific Discovery
 
 education:
   - degree: PhD in Mathematics and Computer Science
     institution: University of Palermo, Palermo, Italy
-    start: 2021-01-11
+    start: 2021-11-01
     end: 2025-02-27
     summary: |
-      Advanced Learning Algorithms with Optimized Pre-processing Techniques for Enhanced Diagnostic Performance in Medical Imaging
+      Thesis: Advanced Learning Algorithms with Optimized Pre-processing Techniques for Enhanced Diagnostic Performance in Medical Imaging.
     button:
       text: Download dissertation
       url: https://www.researchgate.net/publication/395030972_Advanced_Learning_Algorithms_with_Optimized_Pre-processing_Techniques_for_Enhanced_Diagnostic_Performance_in_Medical_Imaging
       icon: hero/arrow-down-tray
+
   - degree: MS in Applied Mathematics
     institution: University of Gujrat, Pakistan
     start: 2017-10-20
     end: 2019-09-30
+    summary: |
+      GPA: 3.91/4.00 | Graduate Gold Medalist.
+
   - degree: BS in Mathematics and Computer Science
     institution: University of Gujrat, Pakistan
     start: 2013-09-01
     end: 2017-10-30
+
 experience:
-  - role: Senior AI Research Scientist
-    org: Fondazione RiMed, 
+  - role: Research Fellow in Data Science and Analytical Chemistry
+    org: University of Plymouth, Plymouth, United Kingdom
+    summary: |
+      - Conducting interdisciplinary research at the intersection of data science, machine learning, and analytical chemistry.
+      - Developing computational and statistical learning approaches for high-dimensional chemical and biomedical datasets.
+      - Investigating breathomics and volatile organic compound (VOC) profiles using advanced analytical platforms, including comprehensive two-dimensional gas chromatography coupled with time-of-flight mass spectrometry (GC×GC-TOFMS).
+      - Applying statistical analysis, feature selection, dimensionality reduction, and machine learning for biomarker discovery and disease classification.
+      - Developing reproducible Python-based analytical workflows for complex experimental datasets.
+      - Exploring machine learning and foundation model approaches for multimodal analytical data and biological discovery.
+
+  - role: Scientific Researcher
+    org: Fondazione Ri.MED, Palermo, Italy
     start: 2024-11-01
     end: 2025-12-31
     summary: |
-      - Developed multi-modal vision systems for anomaly detection in complex structures using volumetric imaging
-      - Implemented deep generative architectures (GANs, CNNs, Diffusion Networks) for precision recognition tasks
-      - Designed noise-robust preprocessing pipelines for MRI/PET, reducing artifacts.
-      - Created multi-task frameworks improving detection accuracy for overlapping morphological features.
-      - Exploring explainable AI (XAI) methods to improve model transparency and critical decision systems.
-      - Collaborating with domain specialists to operationalize vision solutions in regulated environments
-      - Engaging in research and publications to advance AI applications in medical imaging.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
+      - Conducted interdisciplinary research in artificial intelligence, medical imaging, and biomedical data science.
+      - Developed deep learning and computer vision approaches for biomedical image analysis.
+      - Implemented convolutional neural networks (CNNs), generative adversarial networks (GANs), and generative learning architectures for medical imaging applications.
+      - Designed preprocessing and image enhancement pipelines for MRI and PET data.
+      - Investigated multimodal learning, feature representation, and explainable AI for biomedical applications.
+      - Developed reproducible computational workflows using Python, PyTorch, GPU computing, and high-performance computing environments.
+      - Contributed to scientific publications and collaborative research activities.
+
   - role: Research Exchange Scholar
     org: University of Houston, Houston, TX, USA
     start: 2024-01-01
     end: 2024-10-31
     summary: |
-      <ul>
-      <li>Developed volumetric image preprocessing pipelines with artifact reduction, spatial normalization, and noise suppression
-      <li>Implemented signal enhancement techniques (FFT, adaptive filtering) for feature refinement in temporal-spatial data streams
-      <li>Designed ensemble-based prediction systems using Random Forests for complex pattern recognition tasks
-      <li>Architected Linux-based data processing workflows for large-scale dataset management (10TB+)
-      <li>Configured GPU-accelerated HPC environments for distributed deep learning (TensorFlow/PyTorch)
-      <li>Created multimodal fusion frameworks integrating imaging, signal, and contextual metadata
-      <li>Collaborated with cross-functional teams on computer vision and research is published in peer-reviewed journals.
-      <ul>
+      - Contributed to large-scale biomedical and neuroimaging research involving brain imaging datasets.
+      - Developed image preprocessing workflows involving artifact reduction, spatial normalization, and signal enhancement.
+      - Implemented machine learning and ensemble-based predictive modelling approaches.
+      - Worked with large-scale biomedical datasets and Linux-based computational environments.
+      - Configured GPU-accelerated computing workflows for deep learning using Python, TensorFlow, and PyTorch.
+      - Contributed to interdisciplinary research resulting in collaborative peer-reviewed publications.
+
+  - role: Lecturer
+    org: University of Gujrat, Pakistan
+    start: 2019-11-01
+    end: 2021-10-31
+    summary: |
+      - Delivered undergraduate teaching in mathematics and computing-related subjects.
+      - Supported student learning through lectures, tutorials, and academic supervision.
+      - Contributed to academic activities and departmental responsibilities.
+
 skills:
-  - name: Technical Skills
+  - name: Programming and Computational Tools
     items:
       - label: Python
         level: 5
-      - label: Deep/Machine Learning
+      - label: PyTorch
         level: 5
-      - label: Medical Imaging
+      - label: TensorFlow
         level: 4
-  - name: Research & Communication
+      - label: Scientific Computing
+        level: 5
+      - label: Linux and HPC
+        level: 4
+      - label: SLURM and GPU Computing
+        level: 4
+      - label: Git and Docker
+        level: 4
+
+  - name: Artificial Intelligence and Data Science
     items:
+      - label: Machine Learning
+        level: 5
+      - label: Deep Learning
+        level: 5
+      - label: Computer Vision
+        level: 5
+      - label: Generative Models
+        level: 4
+      - label: Multimodal Learning
+        level: 4
+      - label: Explainable AI
+        level: 4
+      - label: Statistical Learning
+        level: 5
+      - label: Feature Selection
+        level: 5
+
+  - name: Biomedical and Analytical Research
+    items:
+      - label: Medical Imaging
+        level: 5
+      - label: Biomedical Data Science
+        level: 5
+      - label: Bioinformatics
+        level: 4
+      - label: High-Dimensional Data Analysis
+        level: 5
+      - label: Breathomics and VOC Data Analysis
+        level: 4
+      - label: MRI and PET Data Processing
+        level: 5
+      - label: Biomarker Discovery
+        level: 4
+
+  - name: Research and Communication
+    items:
+      - label: Scientific Publications
+        level: 5
       - label: Academic Writing
         level: 5
       - label: Conference Presentations
         level: 4
-      - label: Scientific Publications
-        level: 4
+      - label: Interdisciplinary Collaboration
+        level: 5
 
 languages:
   - name: Urdu
     level: 5
     label: Native
+
   - name: Punjabi
     level: 5
     label: Native
+
   - name: English
     level: 5
     label: Advanced
+
   - name: Italian
     level: 3
-    label: Basic
+    label: Elementary
 
 awards:
   - title: Merit-Based Graduate Scholarship
     awarder: University of Gujrat, Pakistan
     date: "2016-10-01"
-    summary: Punjab Education Endowment Fund (Awarded to top 2% of students)
+    summary: Punjab Education Endowment Fund scholarship, awarded to high-achieving students.
     icon: hero/trophy
 
-  - title: Fully Funded PhD Scholarship 
-    awarder: University of Palermo
-    date: "2024-09-25"
+  - title: Fully Funded PhD Scholarship
+    awarder: University of Palermo, Italy
+    date: "2021-11-01"
     icon: hero/trophy
 
-  - title: Graduate Gold Medalist in Applied Mathematics  
+  - title: Graduate Gold Medalist in Applied Mathematics
     awarder: University of Gujrat, Pakistan
-    summary: Academic and Research Excellence Gold Medal | Top-ranked cohort graduate     
-    date: "2021-07-15"
+    date: "2019-09-30"
+    summary: Academic excellence and highest-achieving graduate in the Applied Mathematics programme.
     icon: hero/trophy
