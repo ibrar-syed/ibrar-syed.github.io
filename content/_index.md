@@ -55,26 +55,6 @@ sections:
       columns: '1'
       css_class: 'text-justify'
 
-  # --------------------------------------------------
-  # Research interests
-  # --------------------------------------------------
-  - block: markdown
-    content:
-      title: 'Research Interests'
-      text: |-
-        My main research interests include:
-
-        - Artificial intelligence and machine learning
-        - Deep learning, computer vision and generative models
-        - Biomedical imaging and medical image analysis
-        - Bioinformatics and multimodal biomedical data science
-        - Breathomics, VOC profiling and analytical chemistry
-        - Statistical learning and high-dimensional data analysis
-        - Feature selection, biomarker discovery and predictive modelling
-        - Explainable AI and interpretable machine learning
-        - Foundation models and AI for scientific discovery
-    design:
-      columns: '1'
 
   # --------------------------------------------------
   # Featured publications
