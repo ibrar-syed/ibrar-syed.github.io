@@ -1,3 +1,4 @@
+
 ---
 # Leave the homepage title empty to use the site title
 title: ''
@@ -6,23 +7,23 @@ date: 2022-10-24
 type: landing
 
 design:
-  # Default section spacing
-  spacing: '6rem'
+  spacing: '5rem'
 
 sections:
+  # --------------------------------------------------
+  # Biography and academic profile
+  # --------------------------------------------------
   - block: resume-biography-3
     content:
-      # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: ''
-      # Show a call-to-action button under your biography? (optional)
       button:
-        text: Download CV
+        text: Download Academic CV
         url: uploads/resume.pdf
       headings:
-        about: ''
-        education: ''
-        interests: ''
+        about: About
+        education: Education
+        interests: Research Interests
     design:
       background:
         gradient_mesh:
@@ -33,22 +34,51 @@ sections:
         size: medium
         shape: circle
 
+  # --------------------------------------------------
+  # Research overview
+  # --------------------------------------------------
   - block: markdown
     content:
-      title: '📚 My Research'
-      subtitle: ''
+      title: 'Research Overview'
+      subtitle: 'Artificial Intelligence, Biomedical Data Science and Analytical Chemistry'
       text: |-
-        I specialize in applying advanced artificial intelligence (AI) and deep learning techniques to complex problems in medical imaging, radiomics, and computational fluid dynamics. My research focuses on developing and evaluating novel deep learning architectures—including U-Net, E-Net, GANs, transformer models, and diffusion models—for automated segmentation and analysis of prostate MRI datasets and other biomedical imaging applications.
+        My research focuses on developing and applying machine learning and artificial intelligence methods to complex problems in healthcare and the natural sciences. I work across biomedical imaging, bioinformatics and analytical chemistry, with a particular interest in using data-driven approaches to better understand biological processes and support scientific discovery.
 
-        I also investigate nanofluid dynamics, mixed convection, and variable viscosity effects, exploring the thermal and transport properties of hybrid nanoparticles in fluids to enhance heat transfer and material conductivity.
+        My background includes medical image analysis, computer vision, deep learning and biomedical data science. During my previous research at Fondazione Ri.MED and the University of Houston, I worked on medical imaging, MRI and PET data, image preprocessing, predictive modelling and AI-based approaches for biomedical applications.
 
-        My work integrates quantitative image analysis, radiomics, and advanced modeling to improve diagnostic accuracy, clinical decision-making, and personalized healthcare strategies. I evaluate the clinical applicability of generative AI and deep learning models in medical imaging workflows, focusing on accurate segmentation, predictive modeling, and radiomics feature extraction.
+        I am currently a Research Fellow at the University of Plymouth, where my work focuses on data science and analytical chemistry. I investigate breathomics and volatile organic compounds (VOCs), using statistical analysis and machine learning to study complex chemical profiles, identify potential biomarkers and explore patterns associated with different health conditions. This work involves high-dimensional data analysis, feature selection, classification and reproducible computational methods.
 
-        I am always open to collaborations and interdisciplinary projects at the intersection of AI, medical imaging, computational modeling, and applied physics. Let’s connect to explore innovative solutions! 😃
+        Across these areas, I am particularly interested in developing reliable, interpretable and transferable AI methods that can address real-world research challenges. I also enjoy working with researchers from different disciplines and contributing to collaborative projects that bring together mathematics, computing, biomedical science and analytical chemistry.
+
+        I welcome opportunities for research collaboration, academic exchange and interdisciplinary projects.
     design:
       columns: '1'
       css_class: 'text-justify'
 
+  # --------------------------------------------------
+  # Research interests
+  # --------------------------------------------------
+  - block: markdown
+    content:
+      title: 'Research Interests'
+      text: |-
+        My main research interests include:
+
+        - Artificial intelligence and machine learning
+        - Deep learning, computer vision and generative models
+        - Biomedical imaging and medical image analysis
+        - Bioinformatics and multimodal biomedical data science
+        - Breathomics, VOC profiling and analytical chemistry
+        - Statistical learning and high-dimensional data analysis
+        - Feature selection, biomarker discovery and predictive modelling
+        - Explainable AI and interpretable machine learning
+        - Foundation models and AI for scientific discovery
+    design:
+      columns: '1'
+
+  # --------------------------------------------------
+  # Featured publications
+  # --------------------------------------------------
   - block: collection
     id: papers
     content:
@@ -61,10 +91,12 @@ sections:
       view: article-grid
       columns: 2
 
+  # --------------------------------------------------
+  # Recent publications
+  # --------------------------------------------------
   - block: collection
     content:
       title: Recent Publications
-      text: ''
       filters:
         folders:
           - publications
@@ -72,30 +104,34 @@ sections:
     design:
       view: citation
 
+  # --------------------------------------------------
+  # Academic talks and presentations
+  # --------------------------------------------------
   - block: collection
     id: talks
     content:
-      title: Recent & Upcoming Talks
+      title: Conferences and Presentations
       filters:
         folders:
           - events
     design:
       view: card
 
+  # --------------------------------------------------
+  # Research news and updates
+  # --------------------------------------------------
   - block: collection
     id: news
     content:
-      title: Recent News
-      subtitle: ''
-      text: ''
+      title: Research News and Updates
       page_type: blog
-      count: 10
+      count: 6
       filters:
         author: ''
         category: ''
         tag: ''
         exclude_featured: false
-        exclude_future: false
+        exclude_future: true
         exclude_past: false
         publication_type: ''
       offset: 0
@@ -104,24 +140,4 @@ sections:
       view: card
       spacing:
         padding: [0, 0, 0, 0]
-
-  - block: cta-card
-    demo: true
-    content:
-      title: 👉 Build your own academic website like this
-      text: |-
-        This site is generated by HugoBlox Kit - the FREE, Hugo-based open source website builder trusted by 250,000+ academics like you.
-
-        <a class="github-button" href="https://github.com/HugoBlox/kit" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star HugoBlox/kit on GitHub">Star</a>
-
-        Easily build anything with blocks - no-code required!
-
-        From landing pages, second brains, and courses to academic resumés, conferences, and tech blogs.
-      button:
-        text: Get Started
-        url: https://hugoblox.com/templates/
-    design:
-      card:
-        css_class: 'bg-primary-300 dark:bg-primary-700'
-        css_style: ''
 ---
