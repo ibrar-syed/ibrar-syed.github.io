@@ -3,7 +3,7 @@ slug: me
 is_owner: true
 
 name:
-  display: Syed Ibrar Hussain, PhD, MIEEE
+  display: Syed Ibrar Hussain, PhD
   given: Syed Ibrar
   family: Hussain
   alternate: ''
@@ -12,7 +12,6 @@ name:
 
 postnominals:
   - PhD
-  - MIEEE
 
 status:
   icon: "🔬"
